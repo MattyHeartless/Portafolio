@@ -1,0 +1,9 @@
+# Solo entra lo necesario para compilar
+*
+!package.json
+!package-lock.json
+!next.config.ts
+!tsconfig.json
+!src
+!public
+!docker
