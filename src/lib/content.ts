@@ -5,7 +5,7 @@ export type Lang = "es" | "en";
  * (en `npm run dev` se muestra un aviso para no olvidarlo).
  */
 export const contacto = {
-  correo: "",
+  correo: "lucho.rules23@gmail.com",
   whatsapp: "", // solo números con lada, por ejemplo 5213300000000
   instagram: "",
   linkedin: "",

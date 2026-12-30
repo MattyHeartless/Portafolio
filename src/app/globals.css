@@ -317,6 +317,7 @@ a:hover .flecha { transform: translate(0.14em, -0.14em); }
   .mu-discos { grid-template-columns: repeat(5, 62vw); gap: 0.9rem; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(var(--lado) * -1); padding: 0.8rem var(--lado) 1rem; scroll-padding: var(--lado); }
   .mu-discos li { scroll-snap-align: start; }
   .mu-mas { justify-items: start; }
+  .co li a { font-size: min(1.9rem, 7.4vw); white-space: nowrap; }
   .ad thead { display: none; }
   .ad table, .ad tbody, .ad tr, .ad th, .ad td { display: block; }
   .ad tr { border: 1px solid #b9b9b9; margin-bottom: 1rem; }
